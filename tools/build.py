@@ -42,7 +42,7 @@ def bib(p):
     values = {'author':p['authors'].replace(', ',' and '),'title':'{'+p['title']+'}'}
     if tag == 'article':
         values['journal'] = p['venue']
-    for k in ('booktitle','year','volume','number','pages','doi','url','note'):
+    for k in ('booktitle','year','volume','number','pages','doi','eprint','archivePrefix','url','note'):
         if k in p:
             values[k] = p[k]
     name = ('Zheng' if p['id']=='Reasoning_Survey' else 'Wang') + str(p['year']) + p['id']
@@ -56,6 +56,9 @@ def paper(p, prefix):
     venue = escape(p['venue'])
     if venue=='Manuscript':
         venue=bi('Manuscript','研究手稿')
+    if p.get('review_at'):
+        journal = escape(p['review_at'])
+        venue += ' · ' + bi(f'Under review at {journal}', f'{journal} 审稿中')
     if venue=='SSRN':
         venue+=bi(' preprint',' 预印本')
     links=''

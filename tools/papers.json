@@ -92,11 +92,18 @@
     "id": "CRMSurv",
     "kind": "manuscript",
     "year": 2026,
-    "venue": "Manuscript",
-    "title": "CRMSurv: Learning Compact and Risk-discriminated Multimodal Representations for Cancer Survival Analysis",
-    "authors": "",
-    "abstract": "Multimodal survival analysis improves prognosis prediction by integrating heterogeneous data, including pathology, genomics, and textual reports. While most existing frameworks focus on cross-modal fusion, effective learning also depends on the quality of modality representations prior to interaction. Refinement of these representations still faces two main challenges. First, the severe computational burdens and high-frequency redundancies inherent in massive whole slide image (WSI) patches make compression essential;\nhowever, existing methods struggle to balance representation compactness with the preservation of informative local evidence. Second, the high dimensionality of multimodal data paired with limited cohort scales makes models prone to overfitting frequent yet prognosis-irrelevant noise. To address these issues, we propose CRMSurv, a novel framework that learns Compact and Risk-discriminated Multimodal representations for cancer Survival analysis. Specifically, we develop Reconstructability-aware Patch (RP) Compression, combining compact prototypes and high-reconstruction-error patches to optimally balance primary morphology and complementary local details with fewer tokens. Furthermore, we introduce patient-level Risk-discriminated Learning (RL) with a dynamic risk prototype bank to explicitly supervise representation learning, mitigating overfitting to irrelevant noise by anchoring representations to stable prognostic patterns. Finally, we adopt multi-branch Q-Formers and cross-attention to align these refined representations for multimodal fusion. On six cancer datasets, CRMSurv yields an average 1% improvement over the strongest baseline while retaining just 25% of WSI patches.",
+    "venue": "arXiv",
+    "title": "CRMSurv: Learning Compact and Risk-discriminative Representations for Multimodal Cancer Survival Analysis",
+    "authors": "Huayi Wang, Yutao Sun, Wenjie Deng, Yue Wang, Haochao Ying, Jian Wu",
+    "abstract": "Multimodal survival analysis improves prognosis prediction by integrating heterogeneous data, including pathology, genomics, and textual reports. While most existing frameworks focus on cross-modal fusion, effective learning also depends on the quality of modality representations prior to interaction. Refinement of these representations still faces two main challenges. First, the severe computational burdens and high-frequency redundancies inherent in massive whole slide image (WSI) patches make compression essential;\nhowever, existing methods struggle to balance representation compactness with the preservation of informative local evidence. Second, the high dimensionality of multimodal data paired with limited cohort scales makes models prone to overfitting frequent yet prognosis-irrelevant noise. To address these issues, we propose CRMSurv, a novel framework that learns Compact and Risk-discriminative Multimodal representations for cancer Survival analysis. Specifically, we develop Reconstructability-aware Patch (RP) Compression, combining compact prototypes and high-reconstruction-error patches to optimally balance primary morphology and complementary local details with fewer tokens. Furthermore, we introduce patient-level Risk-discriminative Learning (RL) with a dynamic risk prototype bank to explicitly supervise representation learning, mitigating overfitting to irrelevant noise by anchoring representations to stable prognostic patterns. Finally, we adopt multi-branch Q-Formers and cross-attention to align these refined representations for multimodal fusion. On six cancer datasets, CRMSurv yields an average 1% improvement over the strongest baseline while retaining just 25% of WSI patches.",
     "figure": "CRMSurv.png",
-    "links": {}
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2611.35717",
+      "PDF": "https://arxiv.org/pdf/2611.35717"
+    },
+    "review_at": "IEEE TPAMI",
+    "eprint": "2611.35717",
+    "archivePrefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.35717"
   }
 ]
