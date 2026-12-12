@@ -45,7 +45,9 @@ def bib(p):
     for k in ('booktitle','year','volume','number','pages','doi','eprint','archivePrefix','url','note'):
         if k in p:
             values[k] = p[k]
-    name = ('Zheng' if p['id']=='Reasoning_Survey' else 'Wang') + str(p['year']) + p['id']
+    first_author = p['authors'].split(',')[0]
+    surname = first_author.split()[-1] if first_author.isascii() else 'Wang'
+    name = surname + str(p['year']) + p['id']
     return '@'+tag+'{'+name+',\n  '+',\n  '.join(k+' = {'+str(v)+'}' for k,v in values.items())+'\n}'
 
 def paper(p, prefix):
@@ -59,7 +61,7 @@ def paper(p, prefix):
     if p.get('review_at'):
         journal = escape(p['review_at'])
         venue += ' · ' + bi(f'Under review at {journal}', f'{journal} 审稿中')
-    if venue=='SSRN':
+    if venue in ('SSRN', 'arXiv'):
         venue+=bi(' preprint',' 预印本')
     links=''
     for label,target in p['links'].items():
@@ -67,8 +69,9 @@ def paper(p, prefix):
         symbol = {'PDF':'pdf','Code':'github','Resources':'github'}.get(label,'external')
         cn = {'Code':'代码','Resources':'资料','Journal':'期刊'}.get(label)
         links+=f'<a href="{escape(href)}">{icon(symbol)}{bi(label,cn) if cn else label}</a>'
-    details = f"""<details><summary>{icon('abstract')}{bi('Abstract','摘要')}</summary>
-    <div class="panel">{escape(p['abstract'])}</div></details>"""
+    description = bi('Summary','概要') if p.get('summary') else bi('Abstract','摘要')
+    details = f"""<details><summary>{icon('abstract')}{description}</summary>
+    <div class="panel">{escape(p.get('summary') or p['abstract'])}</div></details>"""
     if authors:
         details += f"""<details><summary>{icon('cite')}BibTeX</summary><div class="panel">
         <button class="copy js">{bi('Copy','复制')}</button><pre>{escape(bib(p))}</pre></div></details>"""

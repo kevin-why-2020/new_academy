@@ -74,19 +74,21 @@
     "doi": "10.3390/e25091350"
   },
   {
-    "id": "Reasoning_Survey",
+    "id": "EviChain",
     "kind": "manuscript",
     "year": 2026,
-    "venue": "SSRN",
-    "title": "Towards Autonomous Decision-Making: A Survey of Multimodal Medical Reasoning",
-    "authors": "Lujie Zheng, Huayi Wang, Yue Wang, Wenjie Deng, Chunlai Dong, Yuyang Xu, Danny Ziyi Chen, Jian Wu, Haochao Ying",
-    "abstract": "Multimodal medical reasoning, a cornerstone of clinical decision-making, is essential for accurate diagnosis, treatment planning, and patient management. With the rapid progress of large language models (LLMs) and multimodal foundation models, enabling machines to reason over heterogeneous medical data has become a central challenge in medical artificial intelligence. This survey presents a comprehensive review of multimodal medical reasoning in the era of multimodal large language models. Specifically, we categorize existing methods into three stages: multimodal data understanding, which focuses on reasoning-oriented data curation and representation learning; multimodal knowledge utilization, which studies how external medical knowledge is constructed, retrieved, and integrated during inference; and multimodal agentic analysis, where reasoning actively guides evidence exploration, hypothesis refinement, and action selection in dynamic clinical environments. These stages delineate a trajectory of increasing decision-making autonomy, offering a principled roadmap for advancing multimodal medical reasoning from model-centric approaches toward agentic and system-level clinical intelligence.",
-    "figure": "Reasoning_survey.png",
+    "venue": "arXiv",
+    "title": "Criterion-guided Evidence Chain Composition and Symbolic Reasoning for Parent-Child Interaction Video Assessment",
+    "authors": "Yutao Sun, Yuxuan Yang, Mengxue Xu, Huayi Wang, Mengli Cheng, Xing Shi, Jian Wu, Hongyan Guan, and Haochao Ying",
+    "summary": "EviChain assesses parent–child interactions by checking whether observations from different moments in a video jointly satisfy a behavioral criterion. It translates each criterion into a logic program and builds a chain of evidence from multiple modalities. The program distinguishes evidence against a behavior from a lack of evidence. Only unresolved cases go to a video-language model. On PCI-Bench, which covers 243 sessions and 73 criteria, symbolic reasoning alone resolved 86.21% of assessments. The full system achieved 69.90% accuracy on PCI-Bench and 79.76% on an external IT-HOME evaluation.",
+    "figure": "EviChain.png",
     "links": {
-      "SSRN": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6732520",
-      "Resources": "https://github.com/ZJUMAI/Multimodal-Medical-Reasoning"
+      "arXiv": "https://arxiv.org/abs/2612.06956",
+      "PDF": "https://arxiv.org/pdf/2612.06956"
     },
-    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6732520"
+    "eprint": "2612.06956",
+    "archivePrefix": "arXiv",
+    "url": "https://arxiv.org/abs/2612.06956"
   },
   {
     "id": "CRMSurv",
@@ -105,5 +107,37 @@
     "eprint": "2611.35717",
     "archivePrefix": "arXiv",
     "url": "https://arxiv.org/abs/2611.35717"
+  },
+  {
+    "id": "GeoSurge",
+    "kind": "manuscript",
+    "year": 2026,
+    "venue": "arXiv",
+    "title": "GeoSurge: Geometry-Grounded Multimodal Reasoning for Auditable Liver Resection Planning",
+    "authors": "Wenjie Deng, Zijian Tu, Xueyin Zhou, Huayi Wang, Zhuoyun Du, Mingyu Chen, Haochao Ying, and Jian Wu",
+    "summary": "GeoSurge generates editable liver resection surfaces from anatomical data and surgical constraints. It represents each patient through measurements derived from segmentation masks and a point cloud that captures anatomical structure. A reasoning model selects or revises a candidate action, and a separate geometry engine constructs the surface and checks it against the constraints. In the reported experiments, the proportion of plans satisfying the constraints rose from 73% to 100% on CRLM and from 56% to 99% on GeoSurge-Bench.",
+    "figure": "GeoSurge.png",
+    "links": {
+      "arXiv": "https://arxiv.org/abs/2611.32657",
+      "PDF": "https://arxiv.org/pdf/2611.32657"
+    },
+    "eprint": "2611.32657",
+    "archivePrefix": "arXiv",
+    "url": "https://arxiv.org/abs/2611.32657"
+  },
+  {
+    "id": "Reasoning_Survey",
+    "kind": "manuscript",
+    "year": 2026,
+    "venue": "SSRN",
+    "title": "Towards Autonomous Decision-Making: A Survey of Multimodal Medical Reasoning",
+    "authors": "Lujie Zheng, Huayi Wang, Yue Wang, Wenjie Deng, Chunlai Dong, Yuyang Xu, Danny Ziyi Chen, Jian Wu, Haochao Ying",
+    "abstract": "Multimodal medical reasoning, a cornerstone of clinical decision-making, is essential for accurate diagnosis, treatment planning, and patient management. With the rapid progress of large language models (LLMs) and multimodal foundation models, enabling machines to reason over heterogeneous medical data has become a central challenge in medical artificial intelligence. This survey presents a comprehensive review of multimodal medical reasoning in the era of multimodal large language models. Specifically, we categorize existing methods into three stages: multimodal data understanding, which focuses on reasoning-oriented data curation and representation learning; multimodal knowledge utilization, which studies how external medical knowledge is constructed, retrieved, and integrated during inference; and multimodal agentic analysis, where reasoning actively guides evidence exploration, hypothesis refinement, and action selection in dynamic clinical environments. These stages delineate a trajectory of increasing decision-making autonomy, offering a principled roadmap for advancing multimodal medical reasoning from model-centric approaches toward agentic and system-level clinical intelligence.",
+    "figure": "Reasoning_survey.png",
+    "links": {
+      "SSRN": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6732520",
+      "Resources": "https://github.com/ZJUMAI/Multimodal-Medical-Reasoning"
+    },
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6732520"
   }
 ]
