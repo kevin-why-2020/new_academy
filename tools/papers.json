@@ -1,0 +1,102 @@
+[
+  {
+    "id": "HDMoE",
+    "kind": "conference",
+    "year": 2026,
+    "venue": "ACM KDD",
+    "title": "HDMoE: A Hierarchical Decoupling-Fusion Mixture-of-Experts Framework for Multimodal Cancer Survival Prediction",
+    "authors": "Huayi Wang, Haochao Ying, Yuyang Xu, Qiyao Zheng, Jun Wang, Cheng Zhang, Ying Sun, Jian Wu",
+    "abstract": "Multimodal survival prediction, a crucial yet challenging task, demands the integration of multimodal medical data (e.g., Whole Slide Images (WSIs) and Genomic Profiles) to achieve accurate prognostic modeling. Given the inherent heterogeneity across modalities, the feature decoupling-fusion paradigm has emerged as a dominant approach. However, these methods have the following shortcomings: (1) fail to reduce the redundant information of modality features before decoupling, which negatively affects the feature decoupling and fusion effect; (2) lack the ability to model the fine-grained relationships of the features and capture the local information interactions between intra- and inter-modality features. To address these issues, we propose a Hierarchical Decoupling-Fusion Mixture-of-Experts (HDMoE) framework with two levels of MoE and Random Feature Reorganization (RFR) modules. In the first-level MoE, shared experts and routed experts are employed to remove redundant information and extract fine-grained specific features within each modality, while the second-level MoE facilitates fine-grained inter-modality feature decoupling. Besides, we design two RFR modules following each level of MoE to finely fuse intra- and inter-modality features, which can help the model capture more fine-grained relationships between modalities. Extensive experimental results on our private Liver Cancer (LC) and three TCGA public datasets confirm the effectiveness of our proposed method.",
+    "figure": "HDMoE.png",
+    "links": {
+      "PDF": "https://arxiv.org/pdf/2605.20891",
+      "Code": "https://github.com/ZJUMAI/HDMoE",
+      "ACM": "https://doi.org/10.1145/3770855.3818968"
+    },
+    "booktitle": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
+    "pages": "12219--12230",
+    "doi": "10.1145/3770855.3818968"
+  },
+  {
+    "id": "DeReF",
+    "kind": "journal",
+    "year": 2026,
+    "venue": "IEEE Transactions on Medical Imaging",
+    "title": "Decouple, Reorganize, and Fuse: A Multimodal Framework for Cancer Survival Prediction",
+    "authors": "Huayi Wang, Haochao Ying, Yuyang Xu, Qibo Qiu, Cheng Zhang, Danny Z. Chen, Ying Sun, Jian Wu",
+    "abstract": "Cancer survival analysis commonly integrates information across diverse medical modalities to make survival-time predictions. Existing methods primarily focus on extracting different decoupled features of modalities and performing fusion operations such as concatenation, attention, and Mixture-of-Experts (MoE)-based fusion. However, these methods still face two key challenges: i) fixed fusion schemes (concatenation and attention) can lead to model over-reliance on predefined feature combinations, limiting the dynamic fusion of decoupled features; ii) in MoE-based fusion methods, each expert network handles separate decoupled features, which limits information interaction among the decoupled features. To address these challenges, we propose a novel Decoupling-Reorganization-Fusion framework (DeReF), which devises a random feature reorganization strategy between modalities decoupling and dynamic MoE fusion modules. Its advantages are: i) it increases the diversity of feature combinations and granularity, enhancing the generalization ability of the subsequent expert networks; ii) it overcomes the problem of information closure and helps expert networks better capture information among decoupled features. Additionally, we incorporate a regional cross-attention network within the modality decoupling module to improve the representation quality of decoupled features. Extensive experimental results on our in-house Liver Cancer (LC) and three widely used public datasets from The Cancer Genome Atlas (TCGA) confirm the effectiveness of our proposed method.",
+    "figure": "DeReF.png",
+    "links": {
+      "PDF": "https://arxiv.org/pdf/2508.18632",
+      "Code": "https://github.com/ZJUMAI/DeReF",
+      "IEEE": "https://ieeexplore.ieee.org/document/11417210"
+    },
+    "volume": "45",
+    "number": "6",
+    "pages": "3124--3136",
+    "doi": "10.1109/TMI.2026.3668773"
+  },
+  {
+    "id": "PhotoCompare",
+    "kind": "journal",
+    "year": 2024,
+    "venue": "计算机系统应用",
+    "title": "基于传统方法与深度学习方法的图片相似度算法比较",
+    "authors": "王华溢, 黄要诚, 蔡波",
+    "abstract": "图片相似度比对作为计算机视觉的一个研究方向,具有广泛的应用前景,例如人脸识别、行人重识别和目标跟踪等.然而,目前有关图片相似度算法的总结和归纳相对较少,并且将其应用在实际工业生产中也存在挑战.本文总结了传统图像处理算法和深度学习图像处理算法在图片相似度比对方面的原理与表现,旨在选取最佳的算法用于药品图片相似度比对的场景中.在传统图像处理算法中, ORB算法在测试集上表现最佳,准确率为93.09%;在深度学习算法中,采用改进的孪生网络结构、发明了一种标签生成法、设置特定的数据增强策略并增加一个特征面分类网络,从而提高了训练效率和准确率.最终的测试结果显示,改进的孪生网络表现最佳,可以实现98.56%的准确率和27.80次/s的推理速度.综上所述,采用改进的孪生网络算法更适用于药品图片的快速比对,并且有望在未来的医药行业中得到广泛应用.",
+    "figure": "chinese.png",
+    "links": {
+      "PDF": "assets/PhotoCompare.pdf",
+      "Journal": "https://www.c-s-a.org.cn/1003-3254/9413.html"
+    },
+    "volume": "33",
+    "number": "2",
+    "pages": "253--264",
+    "doi": "10.15888/j.cnki.csa.009413",
+    "note": "First published online in December 2023"
+  },
+  {
+    "id": "FBANet",
+    "kind": "journal",
+    "year": 2023,
+    "venue": "Entropy",
+    "title": "FBANet: Transfer learning for depression recognition using a feature-enhanced bi-level attention network",
+    "authors": "Huayi Wang, Jie Zhang, Yaocheng Huang, Bo Cai",
+    "abstract": "The House-Tree-Person (HTP) sketch test is a psychological analysis technique designed to assess the mental health status of test subjects. Nowadays, there are mature methods for the recognition of depression using the HTP sketch test. However, existing works primarily rely on manual analysis of drawing features, which has the drawbacks of strong subjectivity and low automation. Only a small number of works automatically recognize depression using machine learning and deep learning methods, but their complex data preprocessing pipelines and multi-stage computational processes indicate a relatively low level of automation. To overcome the above issues, we present a novel deep learning-based one-stage approach for depression recognition in HTP sketches, which has a simple data preprocessing pipeline and calculation process with a high accuracy rate. In terms of data, we use a hand-drawn HTP sketch dataset, which contains drawings of normal people and patients with depression. In the model aspect, we design a novel network called Feature-Enhanced Bi-Level Attention Network (FBANet), which contains feature enhancement and bi-level attention modules. Due to the limited size of the collected data, transfer learning is employed, where the model is pre-trained on a large-scale sketch dataset and fine-tuned on the HTP sketch dataset. On the HTP sketch dataset, utilizing cross-validation, FBANet achieves a maximum accuracy of 99.07% on the validation dataset, with an average accuracy of 97.71%, outperforming traditional classification models and previous works. In summary, the proposed FBANet, after pre-training, demonstrates superior performance on the HTP sketch dataset and is expected to be a method for the auxiliary diagnosis of depression.",
+    "figure": "FBANet.png",
+    "links": {
+      "PDF": "https://mdpi-res.com/d_attachment/entropy/entropy-25-01350/article_deploy/entropy-25-01350.pdf",
+      "Journal": "https://doi.org/10.3390/e25091350"
+    },
+    "volume": "25",
+    "number": "9",
+    "pages": "1350",
+    "doi": "10.3390/e25091350"
+  },
+  {
+    "id": "Reasoning_Survey",
+    "kind": "manuscript",
+    "year": 2026,
+    "venue": "SSRN",
+    "title": "Towards Autonomous Decision-Making: A Survey of Multimodal Medical Reasoning",
+    "authors": "Lujie Zheng, Huayi Wang, Yue Wang, Wenjie Deng, Chunlai Dong, Yuyang Xu, Danny Ziyi Chen, Jian Wu, Haochao Ying",
+    "abstract": "Multimodal medical reasoning, a cornerstone of clinical decision-making, is essential for accurate diagnosis, treatment planning, and patient management. With the rapid progress of large language models (LLMs) and multimodal foundation models, enabling machines to reason over heterogeneous medical data has become a central challenge in medical artificial intelligence. This survey presents a comprehensive review of multimodal medical reasoning in the era of multimodal large language models. Specifically, we categorize existing methods into three stages: multimodal data understanding, which focuses on reasoning-oriented data curation and representation learning; multimodal knowledge utilization, which studies how external medical knowledge is constructed, retrieved, and integrated during inference; and multimodal agentic analysis, where reasoning actively guides evidence exploration, hypothesis refinement, and action selection in dynamic clinical environments. These stages delineate a trajectory of increasing decision-making autonomy, offering a principled roadmap for advancing multimodal medical reasoning from model-centric approaches toward agentic and system-level clinical intelligence.",
+    "figure": "Reasoning_survey.png",
+    "links": {
+      "SSRN": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6732520",
+      "Resources": "https://github.com/ZJUMAI/Multimodal-Medical-Reasoning"
+    },
+    "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6732520"
+  },
+  {
+    "id": "CRMSurv",
+    "kind": "manuscript",
+    "year": 2026,
+    "venue": "Manuscript",
+    "title": "CRMSurv: Learning Compact and Risk-discriminated Multimodal Representations for Cancer Survival Analysis",
+    "authors": "",
+    "abstract": "Multimodal survival analysis improves prognosis prediction by integrating heterogeneous data, including pathology, genomics, and textual reports. While most existing frameworks focus on cross-modal fusion, effective learning also depends on the quality of modality representations prior to interaction. Refinement of these representations still faces two main challenges. First, the severe computational burdens and high-frequency redundancies inherent in massive whole slide image (WSI) patches make compression essential;\nhowever, existing methods struggle to balance representation compactness with the preservation of informative local evidence. Second, the high dimensionality of multimodal data paired with limited cohort scales makes models prone to overfitting frequent yet prognosis-irrelevant noise. To address these issues, we propose CRMSurv, a novel framework that learns Compact and Risk-discriminated Multimodal representations for cancer Survival analysis. Specifically, we develop Reconstructability-aware Patch (RP) Compression, combining compact prototypes and high-reconstruction-error patches to optimally balance primary morphology and complementary local details with fewer tokens. Furthermore, we introduce patient-level Risk-discriminated Learning (RL) with a dynamic risk prototype bank to explicitly supervise representation learning, mitigating overfitting to irrelevant noise by anchoring representations to stable prognostic patterns. Finally, we adopt multi-branch Q-Formers and cross-attention to align these refined representations for multimodal fusion. On six cancer datasets, CRMSurv yields an average 1% improvement over the strongest baseline while retaining just 25% of WSI patches.",
+    "figure": "CRMSurv.png",
+    "links": {}
+  }
+]
