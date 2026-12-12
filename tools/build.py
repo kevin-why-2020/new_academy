@@ -88,9 +88,9 @@ def home():
       <div class="bio"><div class="eyebrow">{bi('Zhejiang University','浙江大学')}</div>
       <h1>{bi('Huayi Wang <small lang="zh-CN">王华溢</small>','王华溢 <small>Huayi Wang</small>')}</h1>
       <p class="en">I’m a Ph.D. student in the College of Computer Science and Technology at <a href="https://www.zju.edu.cn/">Zhejiang University</a>. I work in the Real Doctor Lab with <a href="{ADVISER}">Prof. Jian Wu</a>.</p>
-      <p class="en">I study computer vision and deep learning for medicine. My research focuses on combining pathology images and genomic data to predict cancer survival.</p>
+      <p class="en">I study computer vision and deep learning for medicine. My research focuses on multimodal data fusion in medicine, medical image analysis, and computational pathology.</p>
       <p class="zh">我是<a href="https://www.zju.edu.cn/">浙江大学</a>计算机科学与技术学院的博士研究生，在 Real Doctor Lab 师从<a href="{ADVISER}">吴健教授</a>。</p>
-      <p class="zh">我的研究方向是计算机视觉、深度学习及其在医学中的应用，主要研究如何结合病理图像与基因组数据预测癌症患者的生存期。</p>
+      <p class="zh">我研究计算机视觉和深度学习在医学中的应用，主要关注医学多模态融合、医学图像分析和计算病理学。</p>
       {contacts()}</div>
       <div class="portrait"><img src="assets/huayi.jpg" alt="Huayi Wang" width="880" height="1100" fetchpriority="high"></div>
     </div></section>
