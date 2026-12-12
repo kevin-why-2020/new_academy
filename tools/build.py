@@ -39,7 +39,7 @@ def contacts():
 
 def bib(p):
     tag = {'journal':'article','conference':'inproceedings','manuscript':'misc'}[p['kind']]
-    values = {'author':p['authors'].replace(', ',' and '),'title':'{'+p['title']+'}'}
+    values = {'author':p['authors'].replace(', and ', ', ').replace(', ', ' and '),'title':'{'+p['title']+'}'}
     if tag == 'article':
         values['journal'] = p['venue']
     for k in ('booktitle','year','volume','number','pages','doi','eprint','archivePrefix','url','note'):
