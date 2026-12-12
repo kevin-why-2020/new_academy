@@ -87,9 +87,9 @@ def home():
     <section class="hero"><canvas aria-hidden="true"></canvas><div class="wrap intro">
       <div class="bio"><div class="eyebrow">{bi('Zhejiang University','浙江大学')}</div>
       <h1>{bi('Huayi Wang <small lang="zh-CN">王华溢</small>','王华溢 <small>Huayi Wang</small>')}</h1>
-      <p class="en">I’m a Ph.D. student in the College of Computer Science and Technology at <a href="https://www.zju.edu.cn/">Zhejiang University</a>. I work in the Real Doctor Lab with <a href="{ADVISER}">Prof. Jian Wu</a>.</p>
+      <p class="en">I’m a Ph.D. student in the College of Artificial Intelligence at <a href="https://www.zju.edu.cn/">Zhejiang University</a>. I work in the Real Doctor Lab with <a href="{ADVISER}">Prof. Jian Wu</a>.</p>
       <p class="en">I study computer vision and deep learning for medicine. My research focuses on multimodal data fusion in medicine, medical image analysis, and computational pathology.</p>
-      <p class="zh">我是<a href="https://www.zju.edu.cn/">浙江大学</a>计算机科学与技术学院的博士研究生，在 Real Doctor Lab 师从<a href="{ADVISER}">吴健教授</a>。</p>
+      <p class="zh">我是<a href="https://www.zju.edu.cn/">浙江大学</a>人工智能学院的博士研究生，在 Real Doctor Lab 师从<a href="{ADVISER}">吴健教授</a>。</p>
       <p class="zh">我研究计算机视觉和深度学习在医学中的应用，主要关注医学多模态融合、医学图像分析和计算病理学。</p>
       {contacts()}</div>
       <div class="portrait"><img src="assets/huayi.jpg" alt="Huayi Wang" width="880" height="1100" fetchpriority="high"></div>
@@ -111,7 +111,7 @@ def publications():
     {''.join(paper(p,'../') for p in PAPERS if p['kind']=='manuscript')}</section></div>"""
 
 def cv():
-    schools = [('2024 – '+bi('Present','至今'),'Zhejiang University','浙江大学','Ph.D. student, College of Computer Science and Technology','计算机科学与技术学院 · 博士在读'),
+    schools = [('2024 – '+bi('Present','至今'),'Zhejiang University','浙江大学','Ph.D. student, currently in the College of Artificial Intelligence','博士在读，现就读于人工智能学院'),
                ('2022 – 2024','Wuhan University','武汉大学','M.S., School of Cyber Science and Engineering','国家网络安全学院 · 硕士'),
                ('2018 – 2022','Xinjiang University','新疆大学','B.S., School of Software','软件学院 · 学士')]
     rows = ''.join(f'<div class="school"><div>{dates}</div><div><h3>{bi(en,zh)}</h3>{bi(deg,cn)}</div></div>' for dates,en,zh,deg,cn in schools)
